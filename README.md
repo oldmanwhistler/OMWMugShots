@@ -1,6 +1,6 @@
 # [OMW] Mug Shots
 
-- EN: Debug actions to make colonists to line up for a screenshot.
+- EN: Debug actions to make colonists line up for a screenshot.
 - ZH: 调试操作：让殖民者排队以便截图。
 - KO: 스크린샷을 찍기 위해 정착민들을 줄 세우는 디버그 작업
 - JA: スクリーンショット用に開拓者を一列に並ばせるデバッグアクション
@@ -26,7 +26,7 @@ None
 ## Technical Details
 
 - Safe to add to save. Safe to remove from a save.
-- Have to be in debug mode to use debug actions.
+- Have to be in developer mode to use debug actions.
 
 ## Language Support
 
