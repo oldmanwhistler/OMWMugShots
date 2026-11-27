@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MugShotNoColonists>Aucun colon libre n’est présent sur la carte pour la photo d’identité.</OMW_MugShotNoColonists>
+  <OMW_MugShotNoSpace>L’espace libre est insuffisant pour former le groupe.</OMW_MugShotNoSpace>
+  <OMW_MugShotSuccess>Les colons sont en position pour la photo d’identité.</OMW_MugShotSuccess>
+  <OMW_MugShotRequiresBiotech>Cette action de débogage nécessite le DLC Biotech.</OMW_MugShotRequiresBiotech>
+  <OMW_MugShotNoXenotypes>Aucun xénotype autre que baseliner n’est disponible.</OMW_MugShotNoXenotypes>
+  <OMW_MugShotSpawnedXenotypeColonists>{0} colons aux xénotypes aléatoires ont été générés.</OMW_MugShotSpawnedXenotypeColonists>
+  <OMW_MugShotFaceSouth>MugShot - regarder devant/vers le sud</OMW_MugShotFaceSouth>
+  <OMW_MugShotFaceNorth>MugShot - regarder derrière/vers le nord</OMW_MugShotFaceNorth>
+  <OMW_MugShotFaceWest>MugShot - regarder à gauche/vers l’ouest</OMW_MugShotFaceWest>
+  <OMW_MugShotFaceEast>MugShot - regarder à droite/vers l’est</OMW_MugShotFaceEast>
+  <OMW_MugShotSpawn50>Générer 50 colons aux xénotypes aléatoires</OMW_MugShotSpawn50>
+</LanguageData>

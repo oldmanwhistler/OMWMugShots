@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MugShotNoColonists>지도에 머그샷을 찍을 수 있는 생성된 자유민 식민자가 없습니다.</OMW_MugShotNoColonists>
+  <OMW_MugShotNoSpace>머그샷 대형을 만들 공간이 충분하지 않습니다.</OMW_MugShotNoSpace>
+  <OMW_MugShotSuccess>식민자들이 머그샷 대형을 갖췄습니다.</OMW_MugShotSuccess>
+  <OMW_MugShotRequiresBiotech>이 디버그 작업에는 Biotech DLC가 필요합니다.</OMW_MugShotRequiresBiotech>
+  <OMW_MugShotNoXenotypes>기준형이 아닌 이종족이 없습니다.</OMW_MugShotNoXenotypes>
+  <OMW_MugShotSpawnedXenotypeColonists>무작위 이종족 식민자 {0}명을 생성했습니다.</OMW_MugShotSpawnedXenotypeColonists>
+  <OMW_MugShotFaceSouth>MugShot - 정면/남쪽을 바라보기</OMW_MugShotFaceSouth>
+  <OMW_MugShotFaceNorth>MugShot - 후면/북쪽을 바라보기</OMW_MugShotFaceNorth>
+  <OMW_MugShotFaceWest>MugShot - 왼쪽/서쪽을 바라보기</OMW_MugShotFaceWest>
+  <OMW_MugShotFaceEast>MugShot - 오른쪽/동쪽을 바라보기</OMW_MugShotFaceEast>
+  <OMW_MugShotSpawn50>무작위 이종족 식민자 50명 생성</OMW_MugShotSpawn50>
+</LanguageData>

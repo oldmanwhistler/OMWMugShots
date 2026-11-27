@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MugShotNoColonists>地图上没有可用于合影的已生成自由殖民者。</OMW_MugShotNoColonists>
+  <OMW_MugShotNoSpace>没有足够的可用位置来排列合影队形。</OMW_MugShotNoSpace>
+  <OMW_MugShotSuccess>殖民者已排好合影队形。</OMW_MugShotSuccess>
+  <OMW_MugShotRequiresBiotech>此调试操作需要 Biotech DLC。</OMW_MugShotRequiresBiotech>
+  <OMW_MugShotNoXenotypes>没有可用的非基因基底人异种。</OMW_MugShotNoXenotypes>
+  <OMW_MugShotSpawnedXenotypeColonists>已生成 {0} 名随机异种殖民者。</OMW_MugShotSpawnedXenotypeColonists>
+  <OMW_MugShotFaceSouth>MugShot - 面朝前方/南方</OMW_MugShotFaceSouth>
+  <OMW_MugShotFaceNorth>MugShot - 面朝后方/北方</OMW_MugShotFaceNorth>
+  <OMW_MugShotFaceWest>MugShot - 面朝左侧/西方</OMW_MugShotFaceWest>
+  <OMW_MugShotFaceEast>MugShot - 面朝右侧/东方</OMW_MugShotFaceEast>
+  <OMW_MugShotSpawn50>生成 50 名随机异种殖民者</OMW_MugShotSpawn50>
+</LanguageData>

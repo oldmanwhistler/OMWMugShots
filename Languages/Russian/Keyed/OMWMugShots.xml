@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MugShotNoColonists>На карте нет свободных колонистов для группового снимка.</OMW_MugShotNoColonists>
+  <OMW_MugShotNoSpace>Недостаточно свободного места для построения группы.</OMW_MugShotNoSpace>
+  <OMW_MugShotSuccess>Колонисты построились для группового снимка.</OMW_MugShotSuccess>
+  <OMW_MugShotRequiresBiotech>Для этого действия отладки требуется DLC Biotech.</OMW_MugShotRequiresBiotech>
+  <OMW_MugShotNoXenotypes>Нет доступных ксенотипов, отличных от базового.</OMW_MugShotNoXenotypes>
+  <OMW_MugShotSpawnedXenotypeColonists>Создано колонистов со случайным ксенотипом: {0}.</OMW_MugShotSpawnedXenotypeColonists>
+  <OMW_MugShotFaceSouth>MugShot — лицом вперёд/на юг</OMW_MugShotFaceSouth>
+  <OMW_MugShotFaceNorth>MugShot — лицом назад/на север</OMW_MugShotFaceNorth>
+  <OMW_MugShotFaceWest>MugShot — лицом влево/на запад</OMW_MugShotFaceWest>
+  <OMW_MugShotFaceEast>MugShot — лицом вправо/на восток</OMW_MugShotFaceEast>
+  <OMW_MugShotSpawn50>Создать 50 колонистов со случайными ксенотипами</OMW_MugShotSpawn50>
+</LanguageData>

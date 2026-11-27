@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+  <name>[OMW] Mug Shots</name>
+  <packageId>oldmanwhistler.MugShots</packageId>
+  <author>oldmanwhistler</author>
+  <description>Quickly arrange colonists into a directional mug-shot formation for screenshot purposes.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+</ModMetaData>

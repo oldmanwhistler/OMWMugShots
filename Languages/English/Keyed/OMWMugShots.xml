@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MugShotNoColonists>No spawned free colonists are available for a mug shot.</OMW_MugShotNoColonists>
+  <OMW_MugShotNoSpace>There is not enough clear space to form the mug-shot line-up.</OMW_MugShotNoSpace>
+  <OMW_MugShotSuccess>Colonists formed up for their mug shot.</OMW_MugShotSuccess>
+  <OMW_MugShotRequiresBiotech>This debug action requires the Biotech DLC.</OMW_MugShotRequiresBiotech>
+  <OMW_MugShotNoXenotypes>No non-baseliner xenotypes are available.</OMW_MugShotNoXenotypes>
+  <OMW_MugShotSpawnedXenotypeColonists>Spawned {0} random-xenotype colonists.</OMW_MugShotSpawnedXenotypeColonists>
+  <OMW_MugShotFaceSouth>MugShot - face forwards/south</OMW_MugShotFaceSouth>
+  <OMW_MugShotFaceNorth>MugShot - face backwards/north</OMW_MugShotFaceNorth>
+  <OMW_MugShotFaceWest>MugShot - face left/west</OMW_MugShotFaceWest>
+  <OMW_MugShotFaceEast>MugShot - face right/east</OMW_MugShotFaceEast>
+  <OMW_MugShotSpawn50>MugShot - Spawn 50 random xenotype colonists</OMW_MugShotSpawn50>
+</LanguageData>

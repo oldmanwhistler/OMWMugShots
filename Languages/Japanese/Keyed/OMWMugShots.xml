@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <OMW_MugShotNoColonists>マップ上に、集合写真の対象となるスポーン済みの自由な入植者がいません。</OMW_MugShotNoColonists>
+  <OMW_MugShotNoSpace>集合写真の隊形を作るための空きスペースが足りません。</OMW_MugShotNoSpace>
+  <OMW_MugShotSuccess>入植者が集合写真の隊形に並びました。</OMW_MugShotSuccess>
+  <OMW_MugShotRequiresBiotech>このデバッグ操作にはBiotech DLCが必要です。</OMW_MugShotRequiresBiotech>
+  <OMW_MugShotNoXenotypes>ベースライナー以外のゼノタイプがありません。</OMW_MugShotNoXenotypes>
+  <OMW_MugShotSpawnedXenotypeColonists>ランダムなゼノタイプの入植者を{0}人生成しました。</OMW_MugShotSpawnedXenotypeColonists>
+  <OMW_MugShotFaceSouth>MugShot - 正面／南向き</OMW_MugShotFaceSouth>
+  <OMW_MugShotFaceNorth>MugShot - 背面／北向き</OMW_MugShotFaceNorth>
+  <OMW_MugShotFaceWest>MugShot - 左向き／西向き</OMW_MugShotFaceWest>
+  <OMW_MugShotFaceEast>MugShot - 右向き／東向き</OMW_MugShotFaceEast>
+  <OMW_MugShotSpawn50>ランダムなゼノタイプの入植者を50人生成</OMW_MugShotSpawn50>
+</LanguageData>
