@@ -35,7 +35,7 @@ None
 ## Links
 
 - [Changelog](https://github.com/oldmanwhistler/OMWMugShots/blob/main/Docs/CHANGELOG.md)
-- [Steam](FIXME)
+- [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3846575510)
 - [GitHub](https://github.com/oldmanwhistler/OMWMugShots)
 - [AI Disclosure](https://github.com/oldmanwhistler/OMWMugShots/blob/main/Docs/AI.md)
 - [MIT License](https://github.com/oldmanwhistler/OMWMugShots/blob/main/LICENSE)
