@@ -34,12 +34,12 @@ None
 
 ## Links
 
-- [Changelog](FIXME)
+- [Changelog](https://github.com/oldmanwhistler/OMWMugShots/blob/main/Docs/CHANGELOG.md)
 - [Steam](FIXME)
-- [GitHub](FIXME)
-- [AI Disclosure](FIXME)
-- [MIT License](FIXME)
+- [GitHub](https://github.com/oldmanwhistler/OMWMugShots)
+- [AI Disclosure](https://github.com/oldmanwhistler/OMWMugShots/blob/main/Docs/AI.md)
+- [MIT License](https://github.com/oldmanwhistler/OMWMugShots/blob/main/LICENSE)
 
-![Splash](FIXME)
+![Splash](https://raw.githubusercontent.com/oldmanwhistler/OMWMugShots/refs/heads/main/Docs/images/Splash-big.png)
 
 keywords: modder tools, screenshots, photo mode
