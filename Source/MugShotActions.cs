@@ -16,10 +16,10 @@ namespace OMWMugShots
         {
             return new List<DebugActionNode>
             {
-                MakeAction("OMW_MugShotFaceSouth", FaceSouth),
-                MakeAction("OMW_MugShotFaceNorth", FaceNorth),
-                MakeAction("OMW_MugShotFaceWest", FaceWest),
-                MakeAction("OMW_MugShotFaceEast", FaceEast),
+                MakeToolAction("OMW_MugShotFaceSouth", FaceSouth),
+                MakeToolAction("OMW_MugShotFaceNorth", FaceNorth),
+                MakeToolAction("OMW_MugShotFaceWest", FaceWest),
+                MakeToolAction("OMW_MugShotFaceEast", FaceEast),
                 MakeAction("OMW_MugShotSpawn50", SpawnRandomXenotypeColonists)
             };
         }
@@ -32,10 +32,18 @@ namespace OMWMugShots
             };
         }
 
-        private static void FaceSouth() => FormUp(Rot4.South);
-        private static void FaceNorth() => FormUp(Rot4.North);
-        private static void FaceWest() => FormUp(Rot4.West);
-        private static void FaceEast() => FormUp(Rot4.East);
+        private static DebugActionNode MakeToolAction(string labelKey, Action action)
+        {
+            return new DebugActionNode(labelKey.Translate().ToString(), DebugActionType.ToolMap, action)
+            {
+                category = "Mug Shot"
+            };
+        }
+
+        private static void FaceSouth() => FormUp(Rot4.South, UI.MouseCell());
+        private static void FaceNorth() => FormUp(Rot4.North, UI.MouseCell());
+        private static void FaceWest() => FormUp(Rot4.West, UI.MouseCell());
+        private static void FaceEast() => FormUp(Rot4.East, UI.MouseCell());
 
         private static void SpawnRandomXenotypeColonists()
         {
@@ -81,10 +89,10 @@ namespace OMWMugShots
             Messages.Message("OMW_MugShotSpawnedXenotypeColonists".Translate(spawned), MessageTypeDefOf.PositiveEvent);
         }
 
-        private static void FormUp(Rot4 facing)
+        private static void FormUp(Rot4 facing, IntVec3 anchor)
         {
             Map map = Find.CurrentMap;
-            if (map == null) return;
+            if (map == null || !anchor.InBounds(map)) return;
 
             List<Pawn> colonists = map.mapPawns.FreeColonists
                 .Where(pawn => pawn.Spawned && !pawn.Dead)
@@ -96,7 +104,15 @@ namespace OMWMugShots
                 Messages.Message("OMW_MugShotNoColonists".Translate(), MessageTypeDefOf.RejectInput);
                 return;
             }
-            if (!TryFindMugShotCells(map, colonists, out List<IntVec3> destinations))
+            int nearRadius = Mathf.CeilToInt(Mathf.Sqrt(colonists.Count));
+            if (colonists.All(pawn => Mathf.Abs(pawn.Position.x - anchor.x) <= nearRadius && Mathf.Abs(pawn.Position.z - anchor.z) <= nearRadius))
+            {
+                foreach (Pawn pawn in colonists)
+                    pawn.Rotation = facing;
+                Messages.Message("OMW_MugShotFacingUpdated".Translate(), MessageTypeDefOf.PositiveEvent);
+                return;
+            }
+            if (!TryFindMugShotCells(map, colonists, anchor, out List<IntVec3> destinations))
             {
                 Messages.Message("OMW_MugShotNoSpace".Translate(), MessageTypeDefOf.RejectInput);
                 return;
@@ -121,7 +137,7 @@ namespace OMWMugShots
             Messages.Message("OMW_MugShotSuccess".Translate(colonists.Count), MessageTypeDefOf.PositiveEvent);
         }
 
-        private static bool TryFindMugShotCells(Map map, List<Pawn> colonists, out List<IntVec3> bestCells)
+        private static bool TryFindMugShotCells(Map map, List<Pawn> colonists, IntVec3 anchor, out List<IntVec3> bestCells)
         {
             bestCells = new List<IntVec3>();
             HashSet<Pawn> movingColonists = colonists.ToHashSet();
@@ -142,17 +158,15 @@ namespace OMWMugShots
                 }
             }
 
-            float mapCenterX = (map.Size.x - 1) * 0.5f;
-            float mapCenterZ = (map.Size.z - 1) * 0.5f;
             List<(IntVec3 cell, float distance)> availableCells = new List<(IntVec3, float)>();
-            int parityX = Mathf.RoundToInt(mapCenterX) % 2;
-            int parityZ = Mathf.RoundToInt(mapCenterZ) % 2;
+            int parityX = anchor.x % 2;
+            int parityZ = anchor.z % 2;
             for (int z = parityZ; z < map.Size.z; z += 2)
             {
                 for (int x = parityX; x < map.Size.x; x += 2)
                 {
                     if (blocked[x, z]) continue;
-                    float distance = Mathf.Pow(x - mapCenterX, 2f) + Mathf.Pow(z - mapCenterZ, 2f);
+                    float distance = Mathf.Pow(x - anchor.x, 2f) + Mathf.Pow(z - anchor.z, 2f);
                     availableCells.Add((new IntVec3(x, 0, z), distance));
                 }
             }

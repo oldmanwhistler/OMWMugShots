@@ -3,6 +3,7 @@
   <OMW_MugShotNoColonists>マップ上に、集合写真の対象となるスポーン済みの自由な入植者がいません。</OMW_MugShotNoColonists>
   <OMW_MugShotNoSpace>集合写真の隊形を作るための空きスペースが足りません。</OMW_MugShotNoSpace>
   <OMW_MugShotSuccess>入植者が集合写真の隊形に並びました。</OMW_MugShotSuccess>
+  <OMW_MugShotFacingUpdated>入植者は移動せず、その場で選択した方向を向きました。</OMW_MugShotFacingUpdated>
   <OMW_MugShotRequiresBiotech>このデバッグ操作にはBiotech DLCが必要です。</OMW_MugShotRequiresBiotech>
   <OMW_MugShotNoXenotypes>ベースライナー以外のゼノタイプがありません。</OMW_MugShotNoXenotypes>
   <OMW_MugShotSpawnedXenotypeColonists>ランダムなゼノタイプの入植者を{0}人生成しました。</OMW_MugShotSpawnedXenotypeColonists>

@@ -3,6 +3,7 @@
   <OMW_MugShotNoColonists>No hay colonos libres generados en el mapa para la foto policial.</OMW_MugShotNoColonists>
   <OMW_MugShotNoSpace>No hay suficiente espacio libre para formar la fila de la foto.</OMW_MugShotNoSpace>
   <OMW_MugShotSuccess>Los colonos se han colocado para la foto policial.</OMW_MugShotSuccess>
+  <OMW_MugShotFacingUpdated>Los colonos se giraron hacia la dirección elegida sin moverse.</OMW_MugShotFacingUpdated>
   <OMW_MugShotRequiresBiotech>Esta acción de depuración requiere el DLC Biotech.</OMW_MugShotRequiresBiotech>
   <OMW_MugShotNoXenotypes>No hay xenotipos distintos del baseliner disponibles.</OMW_MugShotNoXenotypes>
   <OMW_MugShotSpawnedXenotypeColonists>Se generaron {0} colonos con xenotipos aleatorios.</OMW_MugShotSpawnedXenotypeColonists>

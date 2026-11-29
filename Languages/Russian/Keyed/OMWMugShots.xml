@@ -3,6 +3,7 @@
   <OMW_MugShotNoColonists>На карте нет свободных колонистов для группового снимка.</OMW_MugShotNoColonists>
   <OMW_MugShotNoSpace>Недостаточно свободного места для построения группы.</OMW_MugShotNoSpace>
   <OMW_MugShotSuccess>Колонисты построились для группового снимка.</OMW_MugShotSuccess>
+  <OMW_MugShotFacingUpdated>Колонисты повернулись в выбранную сторону, не меняя положения.</OMW_MugShotFacingUpdated>
   <OMW_MugShotRequiresBiotech>Для этого действия отладки требуется DLC Biotech.</OMW_MugShotRequiresBiotech>
   <OMW_MugShotNoXenotypes>Нет доступных ксенотипов, отличных от базового.</OMW_MugShotNoXenotypes>
   <OMW_MugShotSpawnedXenotypeColonists>Создано колонистов со случайным ксенотипом: {0}.</OMW_MugShotSpawnedXenotypeColonists>
